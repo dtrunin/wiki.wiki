@@ -294,9 +294,11 @@ Also a clent can disable server push on connection creating.
 	
 https://developers.google.com/web/fundamentals/performance/http2	
 
-	
-	
-	
+# CI/CD
+
+- Continuous integration - project build and test on each commit
+- Continuous delivery - continuous integration + deploy on staging
+- Continuous deployment - continuous delivery + deploy on prod
 	
 	
 	
