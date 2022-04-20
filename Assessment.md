@@ -300,8 +300,11 @@ https://developers.google.com/web/fundamentals/performance/http2
 - Continuous delivery - continuous integration + deploy on staging
 - Continuous deployment - continuous delivery + deploy on prod
 	
-	
-	
-	
-	
+# TDD, BDD
+
+- TDD - write test for a function, then write code
+- BDD - TDD extension, instead a test of function write test for a module
+> - **Given** the user has entered valid login credentials
+> - **When** a user clicks on the login button
+> - **Then** display the successful validation message
 	
