@@ -68,9 +68,9 @@ The second item is read and placed on the wall - larger is to the right, smaller
 Once affinity grouping is complete, estimation unit values such as points or t-shirts can be assigned.
 Estimate the weight of the buckets by estimating just a few sample items from each bucket
 			
-- A`nalogous Estimation - base a new project budget off an old one. Quick and easy, not accurate.
-- `Parametric Estimation - bases a new project on a previous project, but adjusts for variables. More accurate, it may be hard to find data to manipulate for digital projects.
-- Three Point Estimation (PERT) - (Best + Worst + Most Likely Estimates) / 3 = Expected Estimate. Consider risks, more accurate, takes more time and is a more complicated.
+## A`nalogous Estimation - base a new project budget off an old one. Quick and easy, not accurate.
+## `Parametric Estimation - bases a new project on a previous project, but adjusts for variables. More accurate, it may be hard to find data to manipulate for digital projects.
+## Three Point Estimation (PERT) - (Best + Worst + Most Likely Estimates) / 3 = Expected Estimate. Consider risks, more accurate, takes more time and is a more complicated.
 
 # Estimate Inflation
 
