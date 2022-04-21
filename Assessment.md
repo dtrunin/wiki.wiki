@@ -88,11 +88,11 @@ Bases a new project on a previous project, but adjusts for variables. More accur
 
 (Best + Worst + Most Likely Estimates) / 3 = Expected Estimate. Consider risks, more accurate, takes more time and is a more complicated.
 
-# Estimate Inflation
+## Estimate Inflation
 
 To prevent inflation compare task with two previously estimated items - one smaller and one larger.
 
-Unclear requirements	
+## Unclear requirements	
 
 - Start with what we have and go for an iterative development cycle 
 - Divide the project into different phases
