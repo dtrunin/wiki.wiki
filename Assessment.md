@@ -248,7 +248,7 @@ Continuous tasks flow on board, no roles, no estimeates - tasks roughly equell, 
 
 Metrics
 
-- Throughput - tells us capacity via the amount of completed tasks.
+- Throughput - capacity via the amount of completed tasks in a day/week etc.
 - Lead time - is the time between a request being made and a task being released. It’s the total time the client is waiting for a task to be delivered. Cycle Time + waiting of implementation time.
 - Cycle time - is calculated from the time a card is worked on by the team until the time the card is delivered
 - WIP limit - the number of tasks being worked on by an individual or team at one time. Can be set for an entire Kanban process or per step. To avoid multi-task that slows down person's speed.
