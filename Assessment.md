@@ -36,10 +36,18 @@ Accessability, reliability, data store, scalability, Usability, security, config
 	
 # Estimation techniques
 
-- Bottom-up - defining the detailed requirements for the product and then estimate. Accurate, time consuming.
-- Top-down -  gross/rough/high-level estimate only information currently available. After finish - new information is available - repeat. 
+## Bottom-up 
+
+Defining the detailed requirements for the product and then estimate. Accurate, time consuming.
+
+## Top-down 
+
+Gross/rough/high-level estimate only information currently available. After finish - new information is available - repeat. 
 Quick and easy, not accurate.
-- Planning Poker - Fibonacci sequence 1, 2, 3, 5, 8, 13, 20, 40, 100.
+
+## Planning Poker 
+
+Fibonacci sequence 1, 2, 3, 5, 8, 13, 20, 40, 100.
 Small and better-understood features - more accurate. Large number for poorly-understood features - 20 or a 19 or a 22 would be a waste of time.
 Before iteration in which the item will be worked, it can be broken down into smaller pieces and estimated in more granular numbers (1–13).
 Items with point estimates from 1–13 can generally be completed within a single iteration (1–4 weeks).
