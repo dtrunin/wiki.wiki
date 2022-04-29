@@ -360,6 +360,5 @@ https://developers.google.com/web/fundamentals/performance/http2
 
 - Richardson Maturity model
 - Event loop, micro, macro tasks
-- Recap clean code principles like 
 - Basics of functional programming
 
