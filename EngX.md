@@ -9,7 +9,7 @@
 - Specialist's review - review of a specialist who has specific skills and in-depth knowledge in a particular area, usually this specialist is not part of a dev team.
 - Instant review - allows several team members to review code simultaneously. It is usually conducted as pair programming: when two team members write code and review it line by line.
 
-## Check list
+## Checklist
 
 ### Functional Correctness/Business Logic
 
