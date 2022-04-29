@@ -352,7 +352,7 @@ https://developers.google.com/web/fundamentals/performance/http2
       save(param: Bar) { /* Bar logic */ }
     }
     ```
-  - Liskov substitution principle - derived classes must be substitutable for their base classes.
+  - Liskov substitution principle - derived classes must be substitutable for their base classes. If a module depends on some type T then the module must work with any type derived from T.
   - Interface segregation principle - once an interface has become too large, it needs to be split into smaller and more specific interfaces so that any client of the interface will only know about the methods that the client uses.
   - Dependency inversion principle - modules should depend on abstractions, instead of implementations.
 
