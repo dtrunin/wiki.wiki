@@ -324,3 +324,23 @@ https://developers.google.com/web/fundamentals/performance/http2
 > - **When** a user clicks on the login button
 > - **Then** display the successful validation message
 	
+# Clean Code Principles
+
+- KISS - Keep It Simple, Stupid
+- DRY - Don’t Repeat Yourself
+- YAGNI - You Aren’t Gonna Need It
+- BDUF - Big Design Up Front - the program's design is to be completed and perfected before that program's implementation is started
+- SOLID
+-- Single-responsibility principle
+-- Open–closed principle - opened for extension, but closed for modification 
+-- Liskov substitution principle - derived classes must be substitutable for their base classes
+-- Interface segregation principle - once an interface has become too large, it needs to be split into smaller and more specific interfaces so that any client of the interface will only know about the methods that the client uses
+-- Dependency inversion principle - modules should depend on abstractions, instead of implementations
+
+# Todo
+
+- Richardson Maturity model
+- Event loop, micro, macro tasks
+- Recap clean code principles like 
+- Basics of functional programming
+
