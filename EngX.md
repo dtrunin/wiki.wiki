@@ -1,7 +1,8 @@
 # Code analyzing tools
 
 - SonarCube
-- [Fortify](https://www.microfocus.com/portfolio/application-security) is a static code analyzer that performs automated security testing 
+- [Fortify](https://www.microfocus.com/portfolio/application-security) is a static code analyzer that performs automated security testing
+- [Codacy](https://www.codacy.com/)
 
 # Code Review
 
