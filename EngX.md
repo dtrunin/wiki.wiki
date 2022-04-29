@@ -9,7 +9,21 @@
 - Specialist's review - review of a specialist who has specific skills and in-depth knowledge in a particular area, usually this specialist is not part of a dev team.
 - Instant review - allows several team members to review code simultaneously. It is usually conducted as pair programming: when two team members write code and review it line by line.
 
-## Reviewer's Checklist
+## Developers' Checklist
+
+- My code contains changes for only one issue
+- My code compiles (e.g., linting passed, tests are passed, quality gates are passed).
+- My code has been developer-tested and includes unit tests.
+- My code is well-documented.
+- My code is tidy (I paid attention to indentation and line length, and I avoided commented-out code, spelling mistakes, etc.)
+- I have eliminated unused imports and code editor warnings.
+- My code follows my team’s established coding standards.
+- There are no hardcoded, development-only details still in the code.
+- I considered performance and security.
+- No code can be replaced with calls to external reusable components or library functions.
+
+
+## Reviewers' Checklist
 
 ### Functional Correctness/Business Logic
 
