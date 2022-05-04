@@ -82,3 +82,12 @@ Other examples of potential problems are:
 Unobvious/uncounted behaviors of implementation methods
 Use of standards and features not supported in required systems/browsers
 Use of libraries with license types that are not permitted on the project
+
+# Recommended Test Case Management Tools
+
+- Zephyr for Jira
+- Rally
+- Azure DevOps
+- Test Rail
+- Jama
+- QaSpace (used by EPAM Systems, Inc)
