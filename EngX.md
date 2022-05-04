@@ -3,6 +3,10 @@
 - SonarCube
 - [Fortify](https://www.microfocus.com/portfolio/application-security) is a static code analyzer that performs automated security testing
 - [Codacy](https://www.codacy.com/)
+- Arachni, w3af, Skipfish, OWASP ZAP - Dynamic Application Security Testing (DAST) tools
+- For automated security testing, EPAM utilizes the Carrier Platform
+- Automation of findings from manual security testing is performed using the Vividus framework
+
 
 # Code Review
 
