@@ -109,7 +109,11 @@ Use of libraries with license types that are not permitted on the project
 
 # Security Tools
 
-- Vault is a tool for securely persisting credentials or crucial data, such as API keys, passwords, certificates, etc
+- Vault by HashiCorp is a tool for securely persisting credentials or crucial data, such as API keys, passwords, certificates, etc
+- KeePass Password Safe - open source password manager, which helps you to manage your passwords in a secure way
+- LastPass, password manager, saves your passwords and gives you secure access from every computer and mobile device
 - SIEM tools aggregate and analyze data from multiple systems to catch abnormal behavior or potential cyberattacks. They provide a powerful threat detection method, real-time reporting, and long-term security logs and events analytics
 - Luminate is a Software-Defined Perimeter tool used for protecting web applications in EPAM-related projects
 - FileStorage solution provides enterprise-level file storage/distribution service with first-class security features that include malware scanning and a unique system of data sanitization (powered by OPSWAT Metadefender Core). Don’t forget to apply antivirus protection for any files uploaded to an application
+
+Offline password manager with cloud sync option (Onedrive)
