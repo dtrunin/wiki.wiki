@@ -1,6 +1,10 @@
 [Apps comparison article](https://emmanuelbernard.com/blog/2021/03/01/notes-app/)
 [Obsidian video tutorial](https://www.youtube.com/watch?v=njibNuFQwjw)
 
+# Working Copy
+
+The powerful Git client for iOS that clones, edits, commits, pushes & [more](https://workingcopy.app/#).
+
 # Notion
 
 |             |      |
